@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Vibe42/Desktop/**)",
+      "Bash(npm create *)",
+      "Bash(cp -r subtracker-tmp/. Subscription_App/)",
+      "Bash(rm -rf subtracker-tmp)",
+      "Bash(npm install *)",
+      "Read(//tmp/**)",
+      "Bash(rm -f src/App.css)",
+      "Bash(rm -rf src/assets)",
+      "Bash(rm -f public/icons.svg public/vite.svg)"
+    ]
+  }
+}
